@@ -1,0 +1,7 @@
+tunnel: abaee24d-4aeb-4658-b269-e37ca349d66b
+credentials-file: C:\Users\nozom\.cloudflared\abaee24d-4aeb-4658-b269-e37ca349d66b.json
+ingress:
+  - hostname: app.nozomutakeuchi.com
+    service: http://localhost:8080
+  - service: http_status:404
+
